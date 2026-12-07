@@ -28,3 +28,4 @@
 ## Hacking Notes
 
 * [BadSuccessor](hacking-notes/badsuccessor.md)
+* [Prototype Pollution](hacking-notes/prototype-pollution.md)

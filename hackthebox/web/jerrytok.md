@@ -17,6 +17,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 tags:
   - web
   - medium
@@ -132,7 +134,7 @@ We get 200 OK. Now let's check if it's working properly:
 
 `/hacked.php?cmd=return+file_get_contents("index.php");`
 
-<figure><img src="../../.gitbook/assets/image (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (28) (1).png" alt=""><figcaption></figcaption></figure>
 
 Seems fine.
 
@@ -177,13 +179,12 @@ Finally, change the shebang to `#!/bin/sh` because alpine doesn't have bash.
 
 Upload the file to `pastebin` and download it via the file\_\*\_contents functions:
 
-<figure><img src="../../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (9) (1).png" alt=""><figcaption></figcaption></figure>
 
 Include the downloaded file, with checked = any value
 
-<figure><img src="../../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (13) (1).png" alt=""><figcaption></figcaption></figure>
 
 As I'm in Burp, the payload will not get executed because HTML is not rendered, just click the `Render` tab and we are done:
 
-<figure><img src="../../.gitbook/assets/image (26).png" alt=""><figcaption></figcaption></figure>
-
+<figure><img src="../../.gitbook/assets/image (26) (1).png" alt=""><figcaption></figcaption></figure>
