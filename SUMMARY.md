@@ -25,7 +25,7 @@
   * [Notey](ctf-competitions-writeups/bhmea24-quals/notey.md)
   * [Watermelon](ctf-competitions-writeups/bhmea24-quals/watermelon.md)
 
-## Hacking Notes
+## Hacking Notes & Tricks
 
-* [BadSuccessor](hacking-notes/badsuccessor.md)
-* [Prototype Pollution](hacking-notes/prototype-pollution.md)
+* [BadSuccessor](hacking-notes-and-tricks/badsuccessor.md)
+* [Prototype Pollution](hacking-notes-and-tricks/prototype-pollution.md)
