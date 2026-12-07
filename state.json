@@ -1,5 +1,9 @@
 {
   "htb_machines": {
+    "1012": {
+      "name": "Unclaimed",
+      "difficulty": "Medium"
+    },
     "695": {
       "name": "Sweep",
       "difficulty": "Medium"
