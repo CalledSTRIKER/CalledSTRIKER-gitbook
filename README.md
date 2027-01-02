@@ -25,6 +25,6 @@ icon: swords
 
 <img src='assets/htb_bar.svg' width='100%'>
 
-<sub>Last updated: 2027-01-02 10:33 KSA</sub>
+<sub>Last updated: 2027-01-02 17:56 KSA</sub>
 
 <!-- OWNED_SECTION_END -->
